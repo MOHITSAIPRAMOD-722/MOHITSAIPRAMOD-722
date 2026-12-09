@@ -2,8 +2,7 @@ Hey there! 👋 I'm an ECE & VLSI Student
 
 🎓 Engineering Student | Electronics & Communication Engineering
 
-⚡ Passionate about VLSI, Semiconductor Technology, Digital Electronics and Embedded Systems.
-
+⚡ Passionate about VLSI, Semiconductor Technology, Digital Electronics and Embedded Systems.  
 🚀 About Me
 
 - 🌱 Currently learning VLSI and Digital Electronics.
